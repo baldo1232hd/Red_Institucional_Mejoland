@@ -33,8 +33,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "ether5",
-                            "x": 17,
-                            "y": -14
+                            "x": 71,
+                            "y": 4
                         },
                         "node_id": "6a3997b0-3cc3-4e06-9adb-eaa9ac54082d",
                         "port_number": 0
@@ -249,8 +249,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f0/1",
-                            "x": -5,
-                            "y": 9
+                            "x": -28,
+                            "y": 3
                         },
                         "node_id": "7ee096fc-fb72-46ba-a337-26dd67e4c6b4",
                         "port_number": 1
@@ -285,8 +285,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f0/1",
-                            "x": 30,
-                            "y": -17
+                            "x": 60,
+                            "y": -15
                         },
                         "node_id": "f778b508-eff1-4893-b32e-3f177b87f1c0",
                         "port_number": 1
@@ -369,8 +369,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/0",
-                            "x": 28,
-                            "y": -16
+                            "x": 54,
+                            "y": -8
                         },
                         "node_id": "db0da57c-ee22-473d-8f72-e8be22202f2c",
                         "port_number": 0
@@ -405,8 +405,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/0",
-                            "x": 26,
-                            "y": -16
+                            "x": -40,
+                            "y": -11
                         },
                         "node_id": "3d6add8b-e128-43a4-ba0e-6ada76803d29",
                         "port_number": 0
@@ -441,8 +441,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/0",
-                            "x": 40,
-                            "y": -13
+                            "x": 51,
+                            "y": -38
                         },
                         "node_id": "6373a2aa-11df-4893-9678-b2229ebb80c3",
                         "port_number": 0
@@ -477,8 +477,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/0",
-                            "x": 8,
-                            "y": -12
+                            "x": -38,
+                            "y": -16
                         },
                         "node_id": "2029a78a-bccb-498b-be22-ad28d0deae70",
                         "port_number": 0
@@ -549,8 +549,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/1",
-                            "x": 48,
-                            "y": -8
+                            "x": 63,
+                            "y": 4
                         },
                         "node_id": "2029a78a-bccb-498b-be22-ad28d0deae70",
                         "port_number": 1
@@ -573,8 +573,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/10",
-                            "x": -10,
-                            "y": 5
+                            "x": -74,
+                            "y": -18
                         },
                         "node_id": "db0da57c-ee22-473d-8f72-e8be22202f2c",
                         "port_number": 10
@@ -609,8 +609,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/11",
-                            "x": -14,
-                            "y": 26
+                            "x": -68,
+                            "y": 48
                         },
                         "node_id": "db0da57c-ee22-473d-8f72-e8be22202f2c",
                         "port_number": 11
@@ -645,8 +645,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/12",
-                            "x": -12,
-                            "y": 35
+                            "x": -116,
+                            "y": 13
                         },
                         "node_id": "db0da57c-ee22-473d-8f72-e8be22202f2c",
                         "port_number": 12
@@ -837,8 +837,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "e0",
-                            "x": 19,
-                            "y": -8
+                            "x": -10,
+                            "y": -2
                         },
                         "node_id": "2ccf03f7-8a82-4f70-9b89-027c044e63b9",
                         "port_number": 0
@@ -933,8 +933,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "eth1",
-                            "x": -5,
-                            "y": 10
+                            "x": -24,
+                            "y": 25
                         },
                         "node_id": "43c36d39-218c-423a-a439-aefd91b8591b",
                         "port_number": 0
@@ -1005,8 +1005,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "eth1",
-                            "x": -5,
-                            "y": 31
+                            "x": -3,
+                            "y": 38
                         },
                         "node_id": "cd33f6d7-ca7e-499d-8e5f-97897ecc1427",
                         "port_number": 0
@@ -1053,8 +1053,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/0",
-                            "x": -6,
-                            "y": 0
+                            "x": -41,
+                            "y": 5
                         },
                         "node_id": "a4bcc0ac-6234-49af-99e9-259ba970a7de",
                         "port_number": 0
@@ -1089,8 +1089,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/1",
-                            "x": 16,
-                            "y": -15
+                            "x": 6,
+                            "y": -61
                         },
                         "node_id": "a4bcc0ac-6234-49af-99e9-259ba970a7de",
                         "port_number": 1
@@ -1161,8 +1161,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "e0",
-                            "x": 19,
-                            "y": -8
+                            "x": 56,
+                            "y": -17
                         },
                         "node_id": "df199d31-1534-41b7-9695-4689dfa7142a",
                         "port_number": 0
@@ -1233,8 +1233,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/5",
-                            "x": -14,
-                            "y": 18
+                            "x": -83,
+                            "y": 45
                         },
                         "node_id": "3d6add8b-e128-43a4-ba0e-6ada76803d29",
                         "port_number": 5
@@ -1269,11 +1269,83 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "f1/4",
-                            "x": -14,
+                            "x": -49,
                             "y": 18
                         },
                         "node_id": "3d6add8b-e128-43a4-ba0e-6ada76803d29",
                         "port_number": 4
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "1eca6710-1d82-4fad-8db5-b88ec054c6cf",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth0",
+                            "x": 51,
+                            "y": -37
+                        },
+                        "node_id": "7a07ad9d-18dd-4caa-abf4-fd7fa8c3096b",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "nat0",
+                            "x": 97,
+                            "y": 74
+                        },
+                        "node_id": "75af2a55-945b-4900-ad84-41ce55ffc7a8",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "bb018aa1-d3ce-4fe6-9a1e-03b5bd0949f9",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "eth1",
+                            "x": -6,
+                            "y": 22
+                        },
+                        "node_id": "7a07ad9d-18dd-4caa-abf4-fd7fa8c3096b",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 3,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "ether4",
+                            "x": 72,
+                            "y": 21
+                        },
+                        "node_id": "6a3997b0-3cc3-4e06-9adb-eaa9ac54082d",
+                        "port_number": 0
                     }
                 ],
                 "suspend": false
@@ -1311,7 +1383,7 @@
                     "dynamips_id": 1,
                     "exec_area": 64,
                     "idlemax": 500,
-                    "idlepc": "",
+                    "idlepc": "0x605e2080",
                     "idlesleep": 30,
                     "image": "C3660-JK.BIN",
                     "image_md5sum": "fdcf85b8885715ff738967f67326ef93",
@@ -1335,8 +1407,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "3a4219e3-2537-4e5f-ada2-5f2762e7aaaa",
                 "width": 66,
-                "x": -413,
-                "y": -148,
+                "x": -235,
+                "y": -19,
                 "z": 1
             },
             {
@@ -1370,7 +1442,7 @@
                     "dynamips_id": 3,
                     "exec_area": 64,
                     "idlemax": 500,
-                    "idlepc": "",
+                    "idlepc": "0x605e2080",
                     "idlesleep": 30,
                     "image": "C3660-JK.BIN",
                     "image_md5sum": "fdcf85b8885715ff738967f67326ef93",
@@ -1394,8 +1466,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "3a4219e3-2537-4e5f-ada2-5f2762e7aaaa",
                 "width": 66,
-                "x": -162,
-                "y": -140,
+                "x": 32,
+                "y": -16,
                 "z": 1
             },
             {
@@ -1450,8 +1522,8 @@
                 "symbol": ":/symbols/multilayer_switch.svg",
                 "template_id": "8c0e1d37-34d5-43cf-9107-c6395480fc48",
                 "width": 51,
-                "x": -426,
-                "y": 6,
+                "x": -231,
+                "y": 129,
                 "z": 1
             },
             {
@@ -1506,8 +1578,8 @@
                 "symbol": ":/symbols/multilayer_switch.svg",
                 "template_id": "8c0e1d37-34d5-43cf-9107-c6395480fc48",
                 "width": 51,
-                "x": -160,
-                "y": 9,
+                "x": 34,
+                "y": 132,
                 "z": 1
             },
             {
@@ -1562,8 +1634,8 @@
                 "symbol": ":/symbols/multilayer_switch.svg",
                 "template_id": "8c0e1d37-34d5-43cf-9107-c6395480fc48",
                 "width": 51,
-                "x": -525,
-                "y": 253,
+                "x": -323,
+                "y": 322,
                 "z": 1
             },
             {
@@ -1618,8 +1690,8 @@
                 "symbol": ":/symbols/multilayer_switch.svg",
                 "template_id": "8c0e1d37-34d5-43cf-9107-c6395480fc48",
                 "width": 51,
-                "x": -321,
-                "y": 233,
+                "x": -119,
+                "y": 302,
                 "z": 1
             },
             {
@@ -1647,8 +1719,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -703,
-                "y": -133,
+                "x": -508,
+                "y": -9,
                 "z": 1
             },
             {
@@ -1676,8 +1748,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -815,
-                "y": 32,
+                "x": -620,
+                "y": 155,
                 "z": 1
             },
             {
@@ -1705,8 +1777,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -794,
-                "y": 115,
+                "x": -599,
+                "y": 238,
                 "z": 1
             },
             {
@@ -1734,8 +1806,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": 51,
-                "y": -82,
+                "x": 245,
+                "y": 41,
                 "z": 1
             },
             {
@@ -1763,8 +1835,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -595,
-                "y": 373,
+                "x": -418,
+                "y": 409,
                 "z": 1
             },
             {
@@ -1792,8 +1864,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -488,
-                "y": 371,
+                "x": -274,
+                "y": 415,
                 "z": 1
             },
             {
@@ -1821,8 +1893,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -374,
-                "y": 372,
+                "x": -175,
+                "y": 425,
                 "z": 1
             },
             {
@@ -1850,8 +1922,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -264,
-                "y": 390,
+                "x": -57,
+                "y": 416,
                 "z": 1
             },
             {
@@ -1879,8 +1951,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -151,
-                "y": 372,
+                "x": 50,
+                "y": 417,
                 "z": 1
             },
             {
@@ -1908,8 +1980,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -63,
-                "y": 374,
+                "x": 186,
+                "y": 412,
                 "z": 1
             },
             {
@@ -1937,8 +2009,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": 46,
-                "y": 109,
+                "x": 240,
+                "y": 232,
                 "z": 1
             },
             {
@@ -1966,8 +2038,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": 49,
-                "y": 10,
+                "x": 243,
+                "y": 133,
                 "z": 1
             },
             {
@@ -2001,7 +2073,7 @@
                     "dynamips_id": 12,
                     "exec_area": 64,
                     "idlemax": 500,
-                    "idlepc": "",
+                    "idlepc": "0x605e2080",
                     "idlesleep": 30,
                     "image": "C3660-JK.BIN",
                     "image_md5sum": "fdcf85b8885715ff738967f67326ef93",
@@ -2025,8 +2097,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "3a4219e3-2537-4e5f-ada2-5f2762e7aaaa",
                 "width": 66,
-                "x": -569,
-                "y": -234,
+                "x": -374,
+                "y": -110,
                 "z": 1
             },
             {
@@ -2060,7 +2132,7 @@
                     "dynamips_id": 13,
                     "exec_area": 64,
                     "idlemax": 500,
-                    "idlepc": "",
+                    "idlepc": "0x605e2080",
                     "idlesleep": 30,
                     "image": "C3660-JK.BIN",
                     "image_md5sum": "fdcf85b8885715ff738967f67326ef93",
@@ -2084,8 +2156,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "3a4219e3-2537-4e5f-ada2-5f2762e7aaaa",
                 "width": 66,
-                "x": -57,
-                "y": -268,
+                "x": 137,
+                "y": -144,
                 "z": 1
             },
             {
@@ -2154,8 +2226,8 @@
                 "symbol": ":/symbols/router_firewall.svg",
                 "template_id": "cfb745dc-77c3-44d3-aa19-af6c2749bc89",
                 "width": 66,
-                "x": -303,
-                "y": -450,
+                "x": -108,
+                "y": -326,
                 "z": 1
             },
             {
@@ -2224,8 +2296,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "60217a49-cd33-42d7-8df4-3867f45e6d1c",
                 "width": 66,
-                "x": -531,
-                "y": -396,
+                "x": -336,
+                "y": -272,
                 "z": 1
             },
             {
@@ -2294,8 +2366,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "60217a49-cd33-42d7-8df4-3867f45e6d1c",
                 "width": 66,
-                "x": 1,
-                "y": -380,
+                "x": 195,
+                "y": -256,
                 "z": 1
             },
             {
@@ -2364,8 +2436,8 @@
                 "symbol": ":/symbols/router.svg",
                 "template_id": "60217a49-cd33-42d7-8df4-3867f45e6d1c",
                 "width": 66,
-                "x": -363,
-                "y": -568,
+                "x": -168,
+                "y": -444,
                 "z": 1
             },
             {
@@ -2420,8 +2492,8 @@
                 "symbol": ":/symbols/multilayer_switch.svg",
                 "template_id": "8c0e1d37-34d5-43cf-9107-c6395480fc48",
                 "width": 51,
-                "x": -410,
-                "y": -280,
+                "x": -215,
+                "y": -156,
                 "z": 1
             },
             {
@@ -2476,8 +2548,8 @@
                 "symbol": ":/symbols/multilayer_switch.svg",
                 "template_id": "8c0e1d37-34d5-43cf-9107-c6395480fc48",
                 "width": 51,
-                "x": -175,
-                "y": -286,
+                "x": 19,
+                "y": -162,
                 "z": 1
             },
             {
@@ -2505,8 +2577,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -518,
-                "y": -538,
+                "x": -309,
+                "y": -433,
                 "z": 1
             },
             {
@@ -2534,8 +2606,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": -753,
-                "y": -473,
+                "x": -558,
+                "y": -349,
                 "z": 1
             },
             {
@@ -2563,8 +2635,8 @@
                 "symbol": ":/symbols/vpcs_guest.svg",
                 "template_id": "19021f99-e36f-394d-b4a1-8aaa902ab9cc",
                 "width": 65,
-                "x": 135,
-                "y": -384,
+                "x": 329,
+                "y": -260,
                 "z": 1
             },
             {
@@ -2619,8 +2691,116 @@
                 "symbol": ":/symbols/multilayer_switch.svg",
                 "template_id": "8c0e1d37-34d5-43cf-9107-c6395480fc48",
                 "width": 51,
-                "x": -102,
-                "y": 250,
+                "x": 98,
+                "y": 319,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5020,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": "",
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "VyOS-1",
+                    "x": -24,
+                    "y": -23
+                },
+                "locked": false,
+                "name": "VyOS-1",
+                "node_id": "7a07ad9d-18dd-4caa-abf4-fd7fa8c3096b",
+                "node_type": "qemu",
+                "port_name_format": "eth{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapter_type": "virtio-net-pci",
+                    "adapters": 3,
+                    "bios_image": "",
+                    "bios_image_md5sum": null,
+                    "boot_priority": "d",
+                    "cdrom_image": "vyos-2026.12.03-0022-rolling-generic-amd64.iso",
+                    "cdrom_image_md5sum": "4a1680a29056551827a4dcf0db961d53",
+                    "cpu_throttling": 0,
+                    "cpus": 1,
+                    "create_config_disk": false,
+                    "hda_disk_image": "empty8G.qcow2",
+                    "hda_disk_image_md5sum": "bfd65172dea027c3fc2eb5dfa3a7c2b9",
+                    "hda_disk_interface": "ide",
+                    "hdb_disk_image": "",
+                    "hdb_disk_image_md5sum": null,
+                    "hdb_disk_interface": "none",
+                    "hdc_disk_image": "",
+                    "hdc_disk_image_md5sum": null,
+                    "hdc_disk_interface": "none",
+                    "hdd_disk_image": "",
+                    "hdd_disk_image_md5sum": null,
+                    "hdd_disk_interface": "none",
+                    "initrd": "",
+                    "initrd_md5sum": null,
+                    "kernel_command_line": "",
+                    "kernel_image": "",
+                    "kernel_image_md5sum": null,
+                    "legacy_networking": false,
+                    "linked_clone": true,
+                    "mac_address": "0c:07:ad:9d:00:00",
+                    "on_close": "power_off",
+                    "options": "",
+                    "platform": "x86_64",
+                    "process_priority": "normal",
+                    "qemu_path": "/usr/bin/qemu-system-x86_64",
+                    "ram": 1024,
+                    "replicate_network_connection_state": true,
+                    "tpm": false,
+                    "uefi": false,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/classic/router.svg",
+                "template_id": "d9f1da47-65a4-4633-abf2-71472d5699f8",
+                "width": 66,
+                "x": 77,
+                "y": -329,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": null,
+                "console_auto_start": false,
+                "console_type": null,
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 71,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "NAT1",
+                    "x": 58,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "NAT1",
+                "node_id": "75af2a55-945b-4900-ad84-41ce55ffc7a8",
+                "node_type": "nat",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "ports_mapping": [
+                        {
+                            "interface": "virbr0",
+                            "name": "nat0",
+                            "port_number": 0,
+                            "type": "ethernet"
+                        }
+                    ]
+                },
+                "symbol": ":/symbols/nat.svg",
+                "template_id": "df8f4ea9-33b7-3e96-86a2-c39bc9bb649c",
+                "width": 159,
+                "x": 32,
+                "y": -465,
                 "z": 1
             }
         ]
@@ -2628,5 +2808,5 @@
     "type": "topology",
     "variables": null,
     "version": "2.2.61",
-    "zoom": 71
+    "zoom": 60
 }

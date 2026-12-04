@@ -2,31 +2,72 @@
  EMULACION DE LA RED EN GNS3 - Centro Educativo Mejoland
 =====================================================================
 Proyecto GNS3 (version 2.2) con la topologia completa: R1 y R3 (borde), R4 y R5 (proveedores),
-MikroTik CHR (ISP-A), switches de distribucion, acceso y nube (routers c2691 con EtherSwitch),
-3 routers domesticos OpenWrt y 15 PCs virtuales (VPCS) en las VLAN de usuarios.
-Sirve para validar VLAN, HSRP, OSPF, BGP, DHCP y NAT/PAT antes de montar los equipos fisicos.
+MikroTik CHR (ISP-A), VyOS (salida real a Internet por un nodo NAT), switches de distribucion,
+acceso y nube (routers c2691 con EtherSwitch), 3 routers domesticos OpenWrt y 15 PCs virtuales.
+Validado en Fedora 44 con GNS3 2.2.61: VLAN, HSRP, OSPF, BGP con conmutacion por falla,
+NAT/PAT en tres niveles (casa, colegio y proveedor) y publicacion de correo por NAT estatico.
 
 CONTENIDO
   proyecto-mejoland/proyecto-mejoland.gns3   Topologia (equipos, enlaces y posiciones)
-  proyecto-mejoland/project-files/           Configuracion guardada de cada equipo:
-      dynamips/*/configs/*.cfg               Cisco (startup-config)
-      vpcs/*/startup.vpc                     IP de cada PC virtual
-      qemu/*/hda_disk.qcow2                  Disco del MikroTik y de los OpenWrt (sobre su imagen base)
-  appliances/mikrotik-chr.gns3a, openwrt.gns3a   Plantillas para importar MikroTik CHR y OpenWrt
+  proyecto-mejoland/project-files/
+      dynamips/*/configs/*.cfg   Cisco (startup-config)
+      dynamips/*/c2691_*_rom     NVRAM de los switches c2691 (ahi viven las VLAN, vlan.dat)
+      vpcs/*/startup.vpc         IP de cada PC virtual
+      qemu/*/hda_disk.qcow2      Disco del MikroTik y de los OpenWrt (sobre su imagen base)
+  appliances/                    Plantillas para importar MikroTik CHR y OpenWrt
+  vyos-salida-internet.txt       Configuracion de VyOS y del MikroTik para salir a Internet
 
 IMAGENES NECESARIAS (no se incluyen en el repositorio)
-  C3660-JK.BIN                                       Cisco 3660 (R1, R3, R4, R5)
-  c2691-entservicesk9-mz.124-13b_2.image             Cisco 2691 (switches emulados)
-  chr-7.24.6.img                                     MikroTik CHR 7.24.6   (mikrotik.com/download)
-  openwrt-25.12.6-x86-64-generic-ext4-combined.img   OpenWrt 25.12.6       (downloads.openwrt.org)
+  C3660-JK.BIN                                       Cisco 3660 (R1, R3, R4, R5)      -> ~/GNS3/images/IOS
+  c2691-entservicesk9-mz.124-13b_2.image             Cisco 2691 (switches emulados)   -> ~/GNS3/images/IOS
+  chr-7.24.6.img                                     md5 d5f115c8801e855131b443cba9f2be41 -> ~/GNS3/images/QEMU
+  openwrt-25.12.6-x86-64-generic-ext4-combined.img   md5 007c2c6554341870ae961132f6808ddf -> ~/GNS3/images/QEMU
+  vyos-<fecha>-rolling-generic-amd64.iso             gratuita, vyos.net/get/nightly-builds -> ~/GNS3/images/QEMU
   Las imagenes Cisco IOS son software con licencia: cada usuario debe obtenerlas por su cuenta.
-  MikroTik CHR y OpenWrt se descargan gratis de sus sitios oficiales.
+  Descarga de las gratuitas (Linux):
+    mkdir -p ~/GNS3/images/QEMU && cd ~/GNS3/images/QEMU
+    curl -LO https://download.mikrotik.com/routeros/7.24.6/chr-7.24.6.img.zip && unzip chr-7.24.6.img.zip
+    curl -LO https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/openwrt-25.12.6-x86-64-generic-ext4-combined.img.gz
+    gunzip openwrt-25.12.6-x86-64-generic-ext4-combined.img.gz
+    md5sum chr-7.24.6.img openwrt-25.12.6-x86-64-generic-ext4-combined.img
 
 COMO ABRIRLO
-  1. Instalar GNS3 2.2 (con la VM de GNS3 o un servidor Linux con dynamips, qemu y vpcs).
-  2. Cargar las imagenes: Edit > Preferences > Dynamips > IOS routers (c3600 y c2691)
-     y File > Import appliance (appliances/*.gns3a) para MikroTik y OpenWrt.
-  3. Copiar la carpeta proyecto-mejoland a la carpeta de proyectos de GNS3
-     (Linux: ~/GNS3/projects/, Windows: Documentos\GNS3\projects\).
-  4. File > Open project > proyecto-mejoland.gns3 y encender todos los equipos.
-  5. Verificar con las pruebas de 01-red/14-PRUEBAS-red.txt.
+  1. Instalar GNS3 2.2. En Fedora: dnf (gns3-gui gns3-server ubridge qemu-kvm libvirt wireshark
+     xterm) y Dynamips y VPCS compilados desde github.com/GNS3. Ver la guia escrita.
+  2. Plantillas:
+     - Edit > Preferences > Dynamips > IOS routers > New:
+         c3660: plataforma c3600, chasis 3660, 192 MB, slot0 Leopard-2FE, slot1 NM-1FE-TX.
+         c2691: marcar "This is an EtherSwitch router" (slot0 GT96100-FE, slot1 NM-16ESW).
+       NO pulsar "Idle-PC finder" en el asistente: falla porque crea el router sin el chasis.
+       Calcular el Idle-PC con el router encendido: clic derecho > Idle-PC > valor con '*'.
+       Valores obtenidos: c3660 0x605e2080, c2691 0x60a2d954 (ya puestos en este proyecto).
+     - File > Import appliance: appliances/mikrotik-chr.gns3a y appliances/openwrt.gns3a.
+     - VyOS: Preferences > QEMU > Qemu VMs > New: 1024 MB, disco empty8G.qcow2, CD/DVD = la ISO,
+       Boot priority CD/DVD-ROM, 3 adaptadores virtio-net-pci, nombre de puertos eth{0}.
+  3. Copiar la carpeta proyecto-mejoland a ~/GNS3/projects/ (Windows: Documentos\GNS3\projects\)
+     y abrir proyecto-mejoland.gns3. Usar la copia: asi el repositorio no cambia al trabajar.
+  4. Encender por grupos: nube (MikroTik, R4, R5, SWnubeA, SWnubeB), luego colegio (R1, R3,
+     SWdistri1/2, Administracion, Docente, Estudiante), luego casas, PCs, NAT1 y VyOS.
+  5. VyOS arranca desde la ISO: pegar la configuracion de vyos-salida-internet.txt.
+  6. Verificar con 01-red/14-PRUEBAS-red.txt y con: PC9 > ping 8.8.8.8
+
+PROBLEMAS CONOCIDOS
+  - BGP queda en "Active": faltan las VLAN en los c2691 (viven en vlan.dat, no en la startup-config).
+    Revisar con "show vlan-switch brief"; crearlas con: vlan database / vlan N ... / exit
+      SW-NUBE-A: 10 20 203 211 214 245          SW-NUBE-B: 20 202 213 235 245
+      SWdistri1, SWdistri2, Administracion, Docente, Estudiante: 10 20 30 40 50 60 100
+  - Las PCs no llegan a su gateway .1 (HSRP): en las SVI de SWdistri1/2 "standby use-bia"
+    (ya aplicado; los EtherSwitch emulados no atienden bien la MAC virtual de HSRP).
+  - "The image ... is missing": la imagen no esta en ~/GNS3/images/IOS o QEMU.
+  - "Could not start Telnet console ... xterm": sudo dnf install xterm.
+  - Nodo NAT: "virbr0 is missing": sudo virsh net-start default y volver a abrir GNS3.
+  - Copiar y pegar en xterm: seleccionar con el raton copia; clic central pega.
+
+DIFERENCIAS CON EL LABORATORIO FISICO
+  - En GNS3 el ruteo entre VLAN y HSRP estan en SWdistri1/2 (SVI); en el laboratorio fisico final
+    estan en R1 y R3 (nucleo colapsado). BGP, NAT y la publicacion son iguales.
+  - Puertos del MikroTik: en GNS3 Casa 3 va en ether5 y VyOS en ether4
+    (fisico: VyOS en ether5 y Casa 3 en ether8).
+  - Servidores representados con VPCS: PC1 srv-bd 192.168.40.10, PC2 srv-aaa-1 .40.11,
+    PC4 damian .40.13, PC3 correo 192.168.60.10 (DMZ, publicado como 10.1.40.13).
+  - VyOS sale a Internet por el nodo NAT de GNS3 (red 192.168.122.0/24 de libvirt).

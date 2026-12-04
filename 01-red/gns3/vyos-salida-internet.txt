@@ -1,0 +1,34 @@
+=====================================================================
+ SALIDA REAL A INTERNET EN GNS3 (VyOS + nodo NAT)
+=====================================================================
+Cableado en el proyecto:
+  VyOS-1 eth0  -> NAT1 nat0            (Internet real a traves del PC, red 192.168.122.0/24 de libvirt)
+  VyOS-1 eth1  -> MikroTik ether4      (190.0.50.0/30; en el laboratorio fisico era ether5)
+
+VyOS corre desde la ISO (modo live): al reiniciarlo se pierde la configuracion y se vuelve a pegar.
+Usuario de la ISO: vyos / vyos.
+
+--- VyOS ---
+configure
+set interfaces ethernet eth0 address dhcp
+set interfaces ethernet eth1 address 190.0.50.2/30
+set nat source rule 100 outbound-interface name eth0
+set nat source rule 100 translation address masquerade
+set protocols static route 10.0.0.0/8 next-hop 190.0.50.1
+set protocols static route 192.168.100.0/24 next-hop 190.0.50.1
+set protocols static route 192.168.200.0/24 next-hop 190.0.50.1
+commit
+exit
+
+--- MikroTik (ya guardado en su disco del proyecto) ---
+/ip address add address=190.0.50.1/30 interface=ether4 comment="Hacia VyOS"
+/ip route add dst-address=0.0.0.0/0 gateway=190.0.50.2 comment="Salida real via VyOS"
+
+--- Pruebas ---
+VyOS:      ping 8.8.8.8 count 3
+MikroTik:  /ping 8.8.8.8 count=3
+PC9:       ping 8.8.8.8      (Estudiantes llega a Internet real)
+R1:        show ip nat translations | include 8.8.8.8    (192.168.30.11 -> 10.1.1.2)
+VyOS:      show nat source translations                  (10.1.1.2 -> 192.168.122.x)
+En la tabla de VyOS tambien aparecen las tres casas ya traducidas por su OpenWrt:
+tres niveles de NAT (casa, colegio y proveedor).
